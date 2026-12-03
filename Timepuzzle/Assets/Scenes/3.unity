@@ -429,8 +429,10 @@ MonoBehaviour:
   - {fileID: 988348535}
   presentObjects:
   - {fileID: 1506615636}
+  - {fileID: 203448095}
   futureObjects:
   - {fileID: 233223034}
+  - {fileID: 1548305258}
 --- !u!114 &370875336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1444,7 +1446,7 @@ MonoBehaviour:
   _moveSpeed: 8
   _acceleration: 60
   _deceleration: 70
-  _jumpForce: 5
+  _jumpForce: 10
   _jumpCutMultiplier: 0.5
   _coyoteTime: 0.1
   _jumpBufferTime: 0.1
